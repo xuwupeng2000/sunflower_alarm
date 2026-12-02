@@ -123,3 +123,23 @@ header .flower.mascot { width: 112px; height: 96px; margin: 0 auto; overflow: hi
 
 .flower-feature { background: var(--sun-soft); border-color: #f3e2a0; align-items: center; margin-top: 0; }
 .flower-feature p + p { margin-top: 18px; }
+
+.timer-feature {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr) minmax(0, 1fr);
+  grid-template-areas: "ordinary copy workout";
+  align-items: center;
+  gap: clamp(16px, 3vw, 32px);
+}
+.timer-copy { grid-area: copy; }
+.timer-copy h3 { margin: 24px 0 8px; }
+.timer-ordinary { grid-area: ordinary; }
+.timer-workout { grid-area: workout; }
+
+@media (max-width: 700px) {
+  .timer-feature {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "copy copy" "ordinary workout";
+    align-items: start;
+    gap: 16px;
+  }
+}
