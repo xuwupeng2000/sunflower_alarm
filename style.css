@@ -143,3 +143,13 @@ header .flower.mascot { width: 112px; height: 96px; margin: 0 auto; overflow: hi
     gap: 16px;
   }
 }
+
+.growth-feature { align-items: center; }
+.growth-feature h3 { margin: 20px 0 8px; }
+.growth-feature ul + p { margin-top: 8px; }
+.growth-feature figure { width: min(100%, 260px); justify-self: center; }
+
+.schedule-feature { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.schedule-screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 3vw, 24px); }
+.schedule-screens figure { width: min(100%, 260px); justify-self: center; }
+.schedule-screens figcaption { overflow-wrap: anywhere; }

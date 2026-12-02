@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ちいさな花アラーム — 曜日ごとに暮らしを組み立てる人のために。</title>
 <meta name="description" content="曜日ごとに暮らしを計画するあなたへ。毎週の予定も一度だけの用事も、ひと目で。運動やお茶にはタイマーを。広告なし、サブスクなし、ネット接続不要。すべて、あなたのもの。">
-<link rel="stylesheet" href="../style.css?v=timer-layout-1">
+<link rel="stylesheet" href="../style.css?v=flower-care-1">
 <link rel="canonical" href="https://xuwupeng2000.github.io/sunflower_alarm/ja/">
 </head><body><div class="wrap">
 <header><div class="flower mascot" aria-hidden="true"><svg viewBox="275 725 210 180" xmlns="http://www.w3.org/2000/svg"><image href="../media/comic/zh-Hans.webp" width="1024" height="1536"/></svg></div><h1>ちいさな花アラーム</h1><p>曜日ごとに暮らしを組み立てる人のために。</p><p class="weekly-intro">「何曜日に何をするか」で暮らしを組み立てるなら、ちいさな花アラームを。月曜は仕事、水曜はお迎え、金曜は授業、週末は少しゆっくり。曜日ごとに用事と通知時刻を決めれば、毎週繰り返しお知らせします。予定が変わったら一回だけスキップ。来週はいつもどおり。毎週の予定も一度だけの用事も、予定画面でまとめて確認できます。</p><p class="promise">広告なし。サブスクなし。ネット接続不要。すべて、あなたのもの。</p><p class="local-data">アラーム、リマインダー、花の成長記録は端末に保存されます。</p><a class="download" href="https://apps.apple.com/app/id6823854490">App Storeでダウンロード</a></header>
@@ -14,9 +14,15 @@
 
 <section class="comic card" aria-labelledby="comic-title"><h2 id="comic-title">曜日で考える、ふたりの物語</h2><figure><a href="../media/comic/ja.webp" target="_blank" rel="noopener"><img src="../media/comic/ja.webp" alt="曜日ごとに予定を立てる棒人間が、気持ちのわかるひまわりと出会い、運動やお茶のタイマーも見つける六コマ漫画。" width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption>クリックして大きく表示</figcaption></figure></section>
 <section class="features" aria-label="Features">
-<article class="card feature" id="schedule"><div><h2>予定：毎週の予定も、一度だけの用事も</h2><p>今週、来週、その先の予定を週ごとに確認。青は毎週のリマインダー、黄色は一度だけのお知らせです。</p>
-<ul><li>月曜から日曜まで、曜日ごとに時間を設定</li><li>起床、就寝、お迎え、食事などの毎週のリマインダーを追加</li><li>特定の曜日を休止したり、次の一回だけスキップしたり</li><li>週間の予定を確認し、一度だけのリマインダーも追加</li></ul></div><figure><img src="../media/ja/schedule.webp" alt="予定：毎週の予定も、一度だけの用事も" width="390" height="847" loading="lazy"><figcaption>サンプルの予定を使った画面</figcaption></figure></article>
-<div class="details-grid"><article class="card"><h3>一度だけのリマインダー</h3><img src="../media/ja/once.webp" alt="一度だけのリマインダー" width="390" height="847" loading="lazy"></article><article class="card"><h3>到着時刻から、出発をお知らせ</h3><img src="../media/ja/arrival.webp" alt="到着時刻から、出発をお知らせ" width="390" height="847" loading="lazy"></article></div>
+<section class="card feature schedule-feature" id="schedule" aria-labelledby="schedule-title">
+  <div><h2 id="schedule-title">予定：毎週の予定も、一度だけの用事も</h2><p>今週、来週、その先の予定を週ごとに確認。青は毎週のリマインダー、黄色は一度だけのお知らせです。</p>
+<ul><li>月曜から日曜まで、曜日ごとに時間を設定</li><li>起床、就寝、お迎え、食事などの毎週のリマインダーを追加</li><li>特定の曜日を休止したり、次の一回だけスキップしたり</li><li>週間の予定を確認し、一度だけのリマインダーも追加</li></ul></div>
+  <div class="schedule-screens">
+    <figure><img src="../media/ja/schedule.webp" alt="予定：毎週の予定も、一度だけの用事も" width="390" height="847" loading="lazy"><figcaption>サンプルの予定を使った画面</figcaption></figure>
+    <figure><img src="../media/ja/once.webp" alt="一度だけのリマインダー" width="390" height="847" loading="lazy"><figcaption>一度だけのリマインダー</figcaption></figure>
+    <figure><img src="../media/ja/arrival.webp" alt="到着時刻から、出発をお知らせ" width="390" height="847" loading="lazy"><figcaption>到着時刻から、出発をお知らせ</figcaption></figure>
+  </div>
+</section>
 <section class="card feature timer-feature" id="timer" aria-labelledby="timer-title">
   <div class="timer-copy">
     <h2 id="timer-title">タイマー：よく使う時間を保存して、何度でも</h2><p>麺をゆでる、お茶をいれる、ひと休み。タイマーを選び、確認してスタート。<br>よく使う名前と時間は保存して、繰り返し使えます。</p>
@@ -26,7 +32,13 @@
   <figure class="timer-workout"><img src="../media/ja/workout-timers.webp?v=2" alt="1時間のトレーニングと90秒のセット間休憩を同時にカウントダウン。" width="780" height="1694" loading="lazy" decoding="async"><figcaption>1時間のトレーニングと90秒のセット間休憩を同時にカウントダウン。</figcaption></figure>
 </section>
 </section>
-<div class="card"><p>自分だけの花を育てよう<br>ひまわりと蘭から選び、好きな鉢と組み合わせて。じょうろをドラッグして水やり、肥料をドラッグして栄養を。<br>水やりを忘れるとしおれますが、水をあげればまた元気になります。</p></div>
+<section class="card feature growth-feature" id="flower-care" aria-labelledby="flower-care-title">
+  <div><h2 id="flower-care-title">お花の育て方</h2>
+<h3>🌱 ぐんぐん背が伸びる</h3><p>ひまわりと蘭から選び、好きな鉢と組み合わせて。じょうろをドラッグして水やり、肥料をドラッグして栄養を。<br>水やりを忘れるとしおれますが、水をあげればまた元気になります。</p>
+  </div>
+  <figure><img src="../media/sunflower-35-feedings.webp" alt="肥料を35袋あげたヒマワリ" width="500" height="1100" loading="lazy" decoding="async"><figcaption>肥料を35袋あげたヒマワリ</figcaption></figure>
+</section>
+
 <div class="card"><p>ロック画面でも<br>iOS 26のシステムアラームを使用します。アラームの許可が必要です。許可すると、消音モードでもアラームが鳴ります。<br>タイマーの残り時間はロック画面と対応機種のDynamic Islandに表示でき、終了時には通知でお知らせします。</p></div>
 <div class="card"><p>明日のアラームをセットして、今日の花に水をあげよう。</p></div><h2>お問い合わせ・サポート</h2><div class="card contact"><a href="mailto:jack.firewoods2026@gmail.com">jack.firewoods2026@gmail.com</a></div><footer><p><a href="privacy.html">プライバシーポリシー</a></p><p>© 2026 Firewoods</p></footer>
 </div></body></html>
