@@ -25,3 +25,14 @@
   tracker.setAttribute("data-website-id", "592c511d-7af7-4aef-a215-2c7a1019bbd2");
   document.head.appendChild(tracker);
 })();
+
+// Count playback once, even if the viewer pauses and resumes.
+document.addEventListener("DOMContentLoaded", function () {
+  var video = document.querySelector("#your-flower video");
+  if (!video) return;
+  video.addEventListener("playing", function () {
+    function track() { window.umami?.track("alarm_intro_play"); }
+    if (window.umami) track();
+    else document.querySelector("script[data-website-id]")?.addEventListener("load", track, { once: true });
+  }, { once: true });
+});
