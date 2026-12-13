@@ -22,6 +22,7 @@
   var tracker = document.createElement("script");
   tracker.defer = true;
   tracker.src = "https://cloud.umami.is/script.js";
+  tracker.setAttribute("data-tag", "sunflower_alarm");
   tracker.setAttribute("data-website-id", "592c511d-7af7-4aef-a215-2c7a1019bbd2");
   document.head.appendChild(tracker);
 })();
