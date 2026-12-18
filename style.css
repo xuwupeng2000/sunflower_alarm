@@ -157,36 +157,10 @@ header .flower.mascot { width: 112px; height: 96px; margin: 0 auto; overflow: hi
 .plant-stories figure { margin-inline: auto; }
 .plant-stories h3 { overflow-wrap: anywhere; }
 .water-notes { border-top: 1px solid #e6edf1; }
-.garden-light {
-  margin: 24px 0;
-  padding: clamp(14px, 3vw, 32px);
-  border-radius: 22px;
-  background: #f6f4ed;
-  color: #404b40;
-  text-align: center;
-}
-.garden-light h2 { margin: 12px 0; border: none; padding: 0; font: 500 clamp(23px, 3vw, 32px)/1.35 Georgia, "Songti SC", serif; }
-.garden-light p { margin: 0 auto 24px; max-width: 56ch; line-height: 1.9; text-wrap: balance; }
-.garden-light img { width: 100%; height: auto; display: block; border-radius: 12px; }
-.light-controls:not([hidden]) { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 16px; gap: 4px; }
-.light-controls button {
-  min-height: 44px;
-  padding: 6px 16px;
-  font: inherit;
-  font-size: 15px;
-  border: none;
-  border-radius: 24px;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-}
-.light-controls button:hover { background: #e6e7dd; }
-.light-controls button[aria-pressed="true"] { background: #495746; color: white; }
 @media (max-width: 700px) {
   .schedule-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .plant-stories { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .plant-stories figure { width: min(80%, 248px); }
-  .light-controls button { padding-inline: 12px; }
 }
 
 .app-intro { display: grid; grid-template-columns: minmax(0, 1fr) 280px; align-items: center; gap: 36px; }
