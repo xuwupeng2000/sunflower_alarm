@@ -188,3 +188,14 @@ header .flower.mascot { width: 112px; height: 96px; margin: 0 auto; overflow: hi
   .plant-stories figure { width: min(80%, 248px); }
   .light-controls button { padding-inline: 12px; }
 }
+
+.app-intro { display: grid; grid-template-columns: minmax(0, 1fr) 280px; align-items: center; gap: 36px; }
+.app-intro figure { margin: 0 auto; width: min(100%, 280px); }
+.app-intro video, .app-intro img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.app-intro figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.app-intro .weekly-intro { line-height: 1.65; }
+.flower-feature { display: block; }
+@media (max-width: 740px) {
+  .app-intro { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-bottom: 8px; }
+  .app-intro .weekly-intro { font-size: 16px; }
+}
